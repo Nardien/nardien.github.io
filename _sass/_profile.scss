@@ -366,6 +366,12 @@ a {
   font-weight: 700;
 }
 
+.profile-hero .profile-next-role,
+.timeline-item p .profile-next-role {
+  color: var(--profile-accent-dark);
+  font-weight: 700;
+}
+
 .profile-hero .profile-research-link {
   color: var(--profile-accent-dark);
   font-weight: 400;
