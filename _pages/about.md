@@ -2,7 +2,7 @@
 permalink: /
 title: "Minki Kang"
 seo_title: "Minki Kang - Homepage"
-excerpt: "Homepage of Minki Kang, Ph.D. student at KAIST AI."
+excerpt: "Homepage of Minki Kang, Ph.D. student at KAIST AI. I will join the Gemini post-training team at Google Research as a Research Scientist."
 author_profile: true
 hide_header: true
 profile_page: true
@@ -13,7 +13,7 @@ redirect_from:
 
 <section class="profile-hero">
   <h1>Minki Kang</h1>
-  <p class="profile-lede">I am a Ph.D. student at the <a href="https://www.mlai-kaist.com/">Machine Learning and Artificial Intelligence Lab</a> at KAIST, advised by <a href="http://www.sungjuhwang.com/">Prof. Sung Ju Hwang</a>. I am currently a research intern at <strong><a href="https://www.meta.com/superintelligence/">Meta Superintelligence Labs</a></strong>.</p>
+  <p class="profile-lede">I am a Ph.D. student at the <a href="https://www.mlai-kaist.com/">Machine Learning and Artificial Intelligence Lab</a> at KAIST, advised by <a href="http://www.sungjuhwang.com/">Prof. Sung Ju Hwang</a>. I am currently a research intern at <strong><a href="https://www.meta.com/superintelligence/">Meta Superintelligence Labs</a></strong>. I will join the <strong class="profile-next-role">Gemini post-training team at Google Research</strong> as a Research Scientist.</p>
   <p class="profile-lede">During my Ph.D., I completed research internships at <strong><a href="https://research.nvidia.com/labs/twn/">NVIDIA</a></strong> and <strong><a href="https://www.microsoft.com/en-us/research/group/ai-for-domains-aid/">Microsoft</a></strong>, and I completed three years of alternative mandatory military service as <strong><a href="https://elaw.klri.re.kr/eng_mobile/subjectViewer.do?hseq=2222&type=subject&key=korean&pCode=212&pName=Fostering%20Scientist%20and%20Engineer">Technical Research Personnel</a></strong>, working full-time as a <strong>Research Scientist</strong> at <strong><a href="https://aitrics.com/en/">AITRICS</a></strong> and <strong><a href="https://www.krafton.ai/en/">KRAFTON</a></strong>. More details are listed in <a href="#experience">Experience</a>.</p>
   <p class="profile-lede">I am interested in <strong class="profile-research-focus">agentic post-training for language models</strong>: enabling them to overcome the limits of their parametric capacity by learning to interact with their environments. My research spans <a class="profile-research-link" href="https://arxiv.org/abs/2505.17612">distillation</a>, <a class="profile-research-link" href="https://arxiv.org/abs/2605.28774">reinforcement learning</a>, and <a class="profile-research-link" href="https://arxiv.org/abs/2510.00615">harness optimization</a>. You can read more in my <a href="/research-statement/">Research Statement</a>.</p>
   <div class="profile-actions" aria-label="Primary links">
@@ -30,6 +30,10 @@ redirect_from:
     <h2>Updates</h2>
   </div>
   <div class="timeline-list">
+    <article class="timeline-item">
+      <time>Dec. 2026</time>
+      <p>I will join the <strong class="profile-next-role">Gemini post-training team at Google Research</strong> as a Research Scientist.</p>
+    </article>
     <article class="timeline-item">
       <time>Sep. 2026</time>
       <p>My first-authored <a href="https://arxiv.org/abs/2605.28774">AXPO</a> from my NVIDIA Research internship and <strong>five</strong> co-authored papers were accepted to <strong>NeurIPS 2026</strong>. See the <a href="#publications">publication list</a>.</p>
